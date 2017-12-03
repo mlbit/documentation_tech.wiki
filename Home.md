@@ -1,5 +1,5 @@
 # Technical Documentation
-The repository will be used to capture important notes that are related all technology that I'm working.
+The repository will be used to capture important notes that are related to technology that I'm working.
 ## Mining
 1. Running bfgminer
      * bfgminer -o <stratum+tcp://url:port> -u <username.worker> -p <password>
